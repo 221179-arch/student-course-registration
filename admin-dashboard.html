@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Admin Dashboard</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="admin-dashboard.html">
+                Admin Panel
+            </a>
+
+            <div>
+                <a href="manage-courses.html" class="btn btn-light btn-sm">Manage Courses</a>
+                <a href="manage-prerequisites.html" class="btn btn-light btn-sm">Manage Prerequisites</a>
+                <a href="php/logout.php" class="btn btn-danger btn-sm">Logout</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Content -->
+    <div class="container mt-4">
+
+        <h2>Administrator Dashboard</h2>
+        <p>
+            Welcome to the administration area. From this page, you can manage courses,
+            update prerequisite rules, and review the registration status.
+        </p>
+
+        <div class="row">
+
+            <div class="col-md-3">
+                <div class="card text-center mb-3">
+                    <div class="card-body">
+                        <h5>Total Courses</h5>
+                        <p class="display-6">6</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card text-center mb-3">
+                    <div class="card-body">
+                        <h5>Total Students</h5>
+                        <p class="display-6">2</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card text-center mb-3">
+                    <div class="card-body">
+                        <h5>Full Courses</h5>
+                        <p class="display-6">1</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="card text-center mb-3">
+                    <div class="card-body">
+                        <h5>Available Courses</h5>
+                        <p class="display-6">5</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="card mt-3">
+            <div class="card-header">
+                Admin Actions
+            </div>
+
+            <div class="card-body">
+                <p>
+                    Use the buttons below to manage course information and prerequisite rules.
+                </p>
+
+                <a href="manage-courses.html" class="btn btn-primary">Manage Courses</a>
+                <a href="manage-prerequisites.html" class="btn btn-secondary">Manage Prerequisites</a>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
